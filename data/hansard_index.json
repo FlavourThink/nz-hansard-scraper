@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T22:21:23.809021+00:00",
+  "updated_at": "2026-12-26T21:17:11.255687+00:00",
   "coverage_note": "HTML Hansard on parliament.nz is reliably available from ~Feb 2003. Winston Peters first elected 25 Nov 1978; pre-2003 needs PDF/OCR.",
   "days": {
     "2026-08-21": {
@@ -25812,7 +25812,7 @@
     },
     "2026-12-13": {
       "status": "no_sitting",
-      "scraped_at": "2026-12-25T22:18:20.278137+00:00"
+      "scraped_at": "2026-12-26T21:13:20.487443+00:00"
     },
     "2007-11-13": {
       "status": "ok",
@@ -26036,7 +26036,7 @@
     },
     "2026-12-14": {
       "status": "no_sitting",
-      "scraped_at": "2026-12-25T22:18:23.064616+00:00"
+      "scraped_at": "2026-12-26T21:13:23.201975+00:00"
     },
     "2007-09-18": {
       "status": "ok",
@@ -26220,7 +26220,7 @@
     },
     "2026-12-15": {
       "status": "no_sitting",
-      "scraped_at": "2026-12-25T22:18:25.851985+00:00"
+      "scraped_at": "2026-12-26T21:13:25.913997+00:00"
     },
     "2007-08-07": {
       "status": "ok",
@@ -26444,7 +26444,7 @@
     },
     "2026-12-16": {
       "status": "no_sitting",
-      "scraped_at": "2026-12-25T22:18:28.641334+00:00"
+      "scraped_at": "2026-12-26T21:13:28.685118+00:00"
     },
     "2007-06-12": {
       "status": "ok",
@@ -26888,7 +26888,7 @@
     },
     "2026-12-17": {
       "status": "no_sitting",
-      "scraped_at": "2026-12-25T22:18:31.453501+00:00"
+      "scraped_at": "2026-12-26T21:13:31.418778+00:00"
     },
     "2007-02-20": {
       "status": "ok",
@@ -27248,7 +27248,7 @@
     },
     "2026-12-18": {
       "status": "no_sitting",
-      "scraped_at": "2026-12-25T22:18:34.240376+00:00"
+      "scraped_at": "2026-12-26T21:13:34.149728+00:00"
     },
     "2006-11-08": {
       "status": "ok",
@@ -27496,7 +27496,7 @@
     },
     "2026-12-19": {
       "status": "no_sitting",
-      "scraped_at": "2026-12-25T22:18:37.028862+00:00"
+      "scraped_at": "2026-12-26T21:13:36.864195+00:00"
     },
     "2006-09-05": {
       "status": "ok",
@@ -27700,7 +27700,7 @@
     },
     "2026-12-20": {
       "status": "no_sitting",
-      "scraped_at": "2026-12-25T22:18:39.814665+00:00"
+      "scraped_at": "2026-12-26T21:13:39.590731+00:00"
     },
     "2006-07-18": {
       "status": "ok",
@@ -27944,7 +27944,7 @@
     },
     "2026-12-21": {
       "status": "no_sitting",
-      "scraped_at": "2026-12-25T22:18:42.606740+00:00"
+      "scraped_at": "2026-12-26T21:13:42.303355+00:00"
     },
     "2006-05-16": {
       "status": "ok",
@@ -28168,7 +28168,7 @@
     },
     "2026-12-22": {
       "status": "no_sitting",
-      "scraped_at": "2026-12-25T22:18:45.415102+00:00"
+      "scraped_at": "2026-12-26T21:13:45.020773+00:00"
     },
     "2006-03-21": {
       "status": "ok",
@@ -28528,7 +28528,7 @@
     },
     "2026-12-23": {
       "status": "no_sitting",
-      "scraped_at": "2026-12-25T22:18:48.206001+00:00"
+      "scraped_at": "2026-12-26T21:13:47.748620+00:00"
     },
     "2005-12-07": {
       "status": "ok",
@@ -28980,7 +28980,7 @@
     },
     "2026-12-24": {
       "status": "no_sitting",
-      "scraped_at": "2026-12-25T22:18:50.999597+00:00"
+      "scraped_at": "2026-12-26T21:13:50.460820+00:00"
     },
     "2005-07-25": {
       "status": "no_sitting",
@@ -29264,7 +29264,7 @@
     },
     "2026-12-25": {
       "status": "no_sitting",
-      "scraped_at": "2026-12-25T22:18:53.797953+00:00"
+      "scraped_at": "2026-12-26T21:13:53.176017+00:00"
     },
     "2005-05-09": {
       "status": "no_sitting",
@@ -29501,7 +29501,327 @@
       "scraped_at": "2026-12-25T22:21:23.794943+00:00",
       "path": "data/days/2005-03-09.json",
       "raw_text_length": 265691
+    },
+    "2026-12-26": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:13:55.888430+00:00"
+    },
+    "2005-03-08": {
+      "status": "ok",
+      "url": "https://hansard.parliament.nz/api/resources/daily/related/2005-03-08/2005-03-08-daily.pdf",
+      "title": "Published under the authority of the House of Representatives—2005",
+      "scraped_at": "2026-12-26T21:14:00.113060+00:00",
+      "path": "data/days/2005-03-08.json",
+      "raw_text_length": 312413
+    },
+    "2005-03-07": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:14:02.841013+00:00"
+    },
+    "2005-03-04": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:14:05.559064+00:00"
+    },
+    "2005-03-03": {
+      "status": "ok",
+      "url": "https://hansard.parliament.nz/api/resources/daily/related/2005-03-03/2005-03-03-daily.pdf",
+      "title": "Published under the authority of the House of Representatives—2005",
+      "scraped_at": "2026-12-26T21:14:08.931800+00:00",
+      "path": "data/days/2005-03-03.json",
+      "raw_text_length": 22855
+    },
+    "2005-03-02": {
+      "status": "ok",
+      "url": "https://hansard.parliament.nz/api/resources/daily/related/2005-03-02/2005-03-02-daily.pdf",
+      "title": "Published under the authority of the House of Representatives—2005",
+      "scraped_at": "2026-12-26T21:14:13.131830+00:00",
+      "path": "data/days/2005-03-02.json",
+      "raw_text_length": 321489
+    },
+    "2005-03-01": {
+      "status": "ok",
+      "url": "https://hansard.parliament.nz/api/resources/daily/related/2005-03-01/2005-03-01-daily.pdf",
+      "title": "Published under the authority of the House of Representatives—2005",
+      "scraped_at": "2026-12-26T21:14:17.331202+00:00",
+      "path": "data/days/2005-03-01.json",
+      "raw_text_length": 278146
+    },
+    "2005-02-28": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:14:20.059037+00:00"
+    },
+    "2005-02-25": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:14:22.781072+00:00"
+    },
+    "2005-02-24": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:14:25.507134+00:00"
+    },
+    "2005-02-23": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:14:28.238057+00:00"
+    },
+    "2005-02-22": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:14:30.966661+00:00"
+    },
+    "2005-02-21": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:14:34.716696+00:00"
+    },
+    "2005-02-18": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:14:37.431113+00:00"
+    },
+    "2005-02-17": {
+      "status": "ok",
+      "url": "https://hansard.parliament.nz/api/resources/daily/related/2005-02-17/2005-02-17-daily.pdf",
+      "title": "Published under the authority of the House of Representatives—2005",
+      "scraped_at": "2026-12-26T21:14:41.277927+00:00",
+      "path": "data/days/2005-02-17.json",
+      "raw_text_length": 199744
+    },
+    "2005-02-16": {
+      "status": "ok",
+      "url": "https://hansard.parliament.nz/api/resources/daily/related/2005-02-16/2005-02-16-daily.pdf",
+      "title": "Published under the authority of the House of Representatives—2005",
+      "scraped_at": "2026-12-26T21:14:45.448636+00:00",
+      "path": "data/days/2005-02-16.json",
+      "raw_text_length": 314631
+    },
+    "2005-02-15": {
+      "status": "ok",
+      "url": "https://hansard.parliament.nz/api/resources/daily/related/2005-02-15/2005-02-15-daily.pdf",
+      "title": "Published under the authority of the House of Representatives—2005",
+      "scraped_at": "2026-12-26T21:14:49.653802+00:00",
+      "path": "data/days/2005-02-15.json",
+      "raw_text_length": 313964
+    },
+    "2005-02-14": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:14:52.387010+00:00"
+    },
+    "2005-02-11": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:14:55.099912+00:00"
+    },
+    "2005-02-10": {
+      "status": "ok",
+      "url": "https://hansard.parliament.nz/api/resources/daily/related/2005-02-10/2005-02-10-daily.pdf",
+      "title": "Published under the authority of the House of Representatives—2005",
+      "scraped_at": "2026-12-26T21:14:58.941128+00:00",
+      "path": "data/days/2005-02-10.json",
+      "raw_text_length": 193847
+    },
+    "2005-02-09": {
+      "status": "ok",
+      "url": "https://hansard.parliament.nz/api/resources/daily/related/2005-02-09/2005-02-09-daily.pdf",
+      "title": "Published under the authority of the House of Representatives—2005",
+      "scraped_at": "2026-12-26T21:15:03.108833+00:00",
+      "path": "data/days/2005-02-09.json",
+      "raw_text_length": 305752
+    },
+    "2005-02-08": {
+      "status": "ok",
+      "url": "https://hansard.parliament.nz/api/resources/daily/related/2005-02-08/2005-02-08-daily.pdf",
+      "title": "Published under the authority of the House of Representatives—2005",
+      "scraped_at": "2026-12-26T21:15:07.319728+00:00",
+      "path": "data/days/2005-02-08.json",
+      "raw_text_length": 328043
+    },
+    "2005-02-07": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:15:10.049761+00:00"
+    },
+    "2005-02-04": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:15:12.764432+00:00"
+    },
+    "2005-02-03": {
+      "status": "ok",
+      "url": "https://hansard.parliament.nz/api/resources/daily/related/2005-02-03/2005-02-03-daily.pdf",
+      "title": "Published under the authority of the House of Representatives—2005",
+      "scraped_at": "2026-12-26T21:15:16.581763+00:00",
+      "path": "data/days/2005-02-03.json",
+      "raw_text_length": 203519
+    },
+    "2005-02-02": {
+      "status": "ok",
+      "url": "https://hansard.parliament.nz/api/resources/daily/related/2005-02-02/2005-02-02-daily.pdf",
+      "title": "Published under the authority of the House of Representatives—2005",
+      "scraped_at": "2026-12-26T21:15:20.941493+00:00",
+      "path": "data/days/2005-02-02.json",
+      "raw_text_length": 339632
+    },
+    "2005-02-01": {
+      "status": "ok",
+      "url": "https://hansard.parliament.nz/api/resources/daily/related/2005-02-01/2005-02-01-daily.pdf",
+      "title": "Published under the authority of the House of Representatives—2005",
+      "scraped_at": "2026-12-26T21:15:25.148534+00:00",
+      "path": "data/days/2005-02-01.json",
+      "raw_text_length": 329659
+    },
+    "2005-01-31": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:15:27.874891+00:00"
+    },
+    "2005-01-28": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:15:30.591267+00:00"
+    },
+    "2005-01-27": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:15:33.305286+00:00"
+    },
+    "2005-01-26": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:15:36.042983+00:00"
+    },
+    "2005-01-25": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:15:38.771479+00:00"
+    },
+    "2005-01-24": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:15:41.519596+00:00"
+    },
+    "2005-01-21": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:15:44.239861+00:00"
+    },
+    "2005-01-20": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:15:46.964520+00:00"
+    },
+    "2005-01-19": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:15:49.677043+00:00"
+    },
+    "2005-01-18": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:15:52.406327+00:00"
+    },
+    "2005-01-17": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:15:55.117776+00:00"
+    },
+    "2005-01-14": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:15:57.847793+00:00"
+    },
+    "2005-01-13": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:16:00.576633+00:00"
+    },
+    "2005-01-12": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:16:03.306415+00:00"
+    },
+    "2005-01-11": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:16:06.043304+00:00"
+    },
+    "2005-01-10": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:16:08.758616+00:00"
+    },
+    "2005-01-07": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:16:11.493064+00:00"
+    },
+    "2005-01-06": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:16:14.208874+00:00"
+    },
+    "2005-01-05": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:16:16.924353+00:00"
+    },
+    "2005-01-04": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:16:19.653828+00:00"
+    },
+    "2005-01-03": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:16:22.374911+00:00"
+    },
+    "2004-12-31": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:16:25.087813+00:00"
+    },
+    "2004-12-30": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:16:27.803305+00:00"
+    },
+    "2004-12-29": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:16:30.530823+00:00"
+    },
+    "2004-12-28": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:16:33.264749+00:00"
+    },
+    "2004-12-27": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:16:35.977737+00:00"
+    },
+    "2004-12-24": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:16:38.702808+00:00"
+    },
+    "2004-12-23": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:16:41.416483+00:00"
+    },
+    "2004-12-22": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:16:44.137073+00:00"
+    },
+    "2004-12-21": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:16:46.866513+00:00"
+    },
+    "2004-12-20": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:16:49.605634+00:00"
+    },
+    "2004-12-17": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:16:52.318706+00:00"
+    },
+    "2004-12-16": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:16:55.032045+00:00"
+    },
+    "2004-12-15": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:16:57.757880+00:00"
+    },
+    "2004-12-14": {
+      "status": "ok",
+      "url": "https://hansard.parliament.nz/api/resources/daily/related/2004-12-14/2004-12-14-daily.pdf",
+      "title": "Published under the authority of the House of Representatives—2004",
+      "scraped_at": "2026-12-26T21:17:01.951032+00:00",
+      "path": "data/days/2004-12-14.json",
+      "raw_text_length": 303484
+    },
+    "2004-12-13": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:17:04.684672+00:00"
+    },
+    "2004-12-10": {
+      "status": "no_sitting",
+      "scraped_at": "2026-12-26T21:17:07.404376+00:00"
+    },
+    "2004-12-09": {
+      "status": "ok",
+      "url": "https://hansard.parliament.nz/api/resources/daily/related/2004-12-09/2004-12-09-daily.pdf",
+      "title": "Published under the authority of the House of Representatives—2004",
+      "scraped_at": "2026-12-26T21:17:11.248036+00:00",
+      "path": "data/days/2004-12-09.json",
+      "raw_text_length": 172867
     }
   },
-  "backfill_cursor": "2005-03-09"
+  "backfill_cursor": "2004-12-09"
 }
